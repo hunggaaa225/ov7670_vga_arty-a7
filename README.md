@@ -2,6 +2,14 @@
 
 Dự án thu ảnh màu **640 × 480** từ camera OV7670, lưu khung hình RGB565 vào DDR3 rồi xuất hình qua Pmod VGA. Mỗi khung hình chiếm 614.400 byte.
 
+## Báo cáo
+
+[Đọc báo cáo đề tài 67 của Nguyễn Văn Hùng (PDF, 16 MB)](docs/67_Nguyen_Van_Hung.pdf)
+
+## Video demo
+
+[Mở video demo hệ thống OV7670 trên Arty A7-35T (MP4, 7,2 MB)](docs/hung.mp4)
+
 ## Luồng dữ liệu
 
 - [top.sv](local/ddr3_640/top.sv) kết nối các khối. Bộ điều khiển cấu hình camera qua SCCB và đọc lại thanh ghi để kiểm tra.
