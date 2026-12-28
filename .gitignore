@@ -1,0 +1,11 @@
+/vivado_ddr3/
+/bitstream/
+/reports/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.rpt
+*.str
+*.wdb
+*.pb
