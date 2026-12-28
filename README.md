@@ -8,7 +8,9 @@ Dự án thu ảnh màu **640 × 480** từ camera OV7670, lưu khung hình RGB5
 
 ## Video demo
 
-[Mở video demo hệ thống OV7670 trên Arty A7-35T (MP4, 7,2 MB)](docs/hung.mp4)
+![Demo thu hình từ OV7670 và hiển thị qua VGA trên Arty A7-35T](docs/demo.webp)
+
+[Tải video gốc (MP4, 720p, 28 giây)](https://github.com/hunggaaa225/ov7670_vga_arty-a7/raw/refs/heads/main/docs/hung.mp4)
 
 ## Luồng dữ liệu
 
