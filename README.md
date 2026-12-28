@@ -29,14 +29,13 @@ Script đầu tạo project và IP DDR3 từ [mig.prj](local/ddr3_640/mig.prj). 
 
 Đối chiếu dây OV7670 và Pmod VGA với [pins.xdc](local/ddr3_640/pins.xdc) trước khi cấp nguồn. Kết nối màn hình VGA và cáp USB-JTAG. Trong Vivado, chọn **Hardware Manager → Open Target → Auto Connect → Program Device**, chọn `top.bit` vừa tạo và để trống **Debug probes file**.
 
-Bật SW0, tắt SW1–SW3, thả BTN1 rồi nhấn và thả BTN0. Khi có hình bình thường, LED0–LED2 sáng và LED3 tắt.
+Bật SW0, tắt SW2 và SW3, thả BTN1 rồi nhấn và thả BTN0. Khi có hình bình thường, LED0–LED2 sáng và LED3 tắt.
 
 | Điều khiển | Chức năng |
 | --- | --- |
 | BTN0 | Đặt lại hệ thống |
 | BTN1 | Giữ để hiện tám sọc màu do FPGA tạo |
 | SW0 | Bật hoặc tắt làm mịn chuyển sắc |
-| SW1 | Không dùng trong phiên bản màu |
 | SW2 | Bật rồi nhấn BTN0 để thử sọc màu của camera |
 | SW3 | Hiện dải chuyển sắc do FPGA tạo |
 
